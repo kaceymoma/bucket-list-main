@@ -1,0 +1,262 @@
+/* ===== 배경 그라데이션 ===== */
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 40%, #f093fb 100%);
+    background-attachment: fixed;
+}
+
+/* ===== 헤더 ===== */
+.header-icon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+}
+
+.header-subtitle {
+    opacity: 0.85;
+    font-size: 1rem;
+}
+
+/* ===== 유리 카드 (Glassmorphism) ===== */
+.glass-card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== 통계 ===== */
+.stat-item {
+    flex: 1;
+    padding: 0.25rem 0;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 0.2rem;
+    font-weight: 500;
+}
+
+.stat-total     { color: #fff; }
+.stat-completed { color: #6ee7b7; }
+.stat-progress  { color: #fcd34d; }
+.stat-rate      { color: #c4b5fd; }
+
+.stat-divider {
+    width: 1px;
+    background: rgba(255,255,255,0.2);
+    align-self: stretch;
+    margin: 4px 0;
+}
+
+/* ===== 입력 폼 ===== */
+.bucket-input {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid transparent;
+    color: #374151;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.bucket-input::placeholder {
+    color: #9ca3af;
+}
+
+.bucket-input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.2);
+    background: #fff;
+}
+
+.add-btn {
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: white;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.4);
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    box-shadow: 0 6px 16px rgba(124, 58, 237, 0.5);
+    transform: translateY(-1px);
+}
+
+/* ===== 필터 버튼 ===== */
+.filter-btn {
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.875rem;
+}
+
+.filter-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.filter-btn.active {
+    background: rgba(255, 255, 255, 0.95);
+    color: #7c3aed;
+    font-weight: 700;
+    border-color: transparent;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== 버킷 아이템 ===== */
+.bucket-item {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    animation: slideIn 0.3s ease-out;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.bucket-item:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+    transform: translateY(-1px);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== 완료 아이템 ===== */
+.bucket-item .line-through {
+    text-decoration: line-through;
+    opacity: 0.45;
+}
+
+/* ===== 체크박스 버튼 ===== */
+.bucket-item button:first-child:hover {
+    transform: scale(1.1);
+}
+
+/* ===== 수정/삭제 버튼 ===== */
+.edit-btn {
+    background: #ede9fe;
+    color: #7c3aed;
+    border-radius: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    transition: background 0.15s;
+}
+
+.edit-btn:hover {
+    background: #ddd6fe;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    transition: background 0.15s;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
+/* ===== 모달 ===== */
+.modal-card {
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    animation: scaleIn 0.2s ease-out;
+}
+
+#editModal {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* ===== 빈 상태 ===== */
+#emptyState {
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* ===== 통계 숫자 트랜지션 ===== */
+#totalCount, #completedCount, #progressCount, #completionRate {
+    transition: all 0.3s ease;
+}
+
+/* ===== 버튼 클릭 효과 ===== */
+button:active {
+    transform: scale(0.97);
+}
+
+/* ===== 스크롤바 ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.3); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.5); }
+
+/* ===== 모바일 반응형 ===== */
+@media (max-width: 640px) {
+    .bucket-item {
+        flex-wrap: wrap;
+    }
+
+    .bucket-item > div:last-child {
+        width: 100%;
+        justify-content: flex-end;
+        margin-top: 8px;
+    }
+
+    .filter-btn {
+        font-size: 0.8rem;
+        padding: 0.45rem 0.9rem;
+    }
+}
+
+/* ===== 다크 모드 ===== */
+@media (prefers-color-scheme: dark) {
+    .bucket-item {
+        background: rgba(30, 20, 50, 0.75);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .bucket-item p.text-gray-800 {
+        color: #f3f4f6;
+    }
+
+    .modal-card {
+        background: #1e1b2e;
+        color: #f3f4f6;
+    }
+
+    .modal-card h3 {
+        color: #f3f4f6;
+    }
+
+    .bucket-input {
+        background: rgba(255,255,255,0.1);
+        color: #f3f4f6;
+    }
+
+    .bucket-input::placeholder {
+        color: rgba(255,255,255,0.4);
+    }
+}
